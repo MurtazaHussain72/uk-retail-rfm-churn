@@ -87,9 +87,9 @@ Logistic Regression
 
 ### 📉 Model Evaluation
 
-- ROC Curve Analysis  
-- AUC Score Calculation  
-- Probability-based churn risk segmentation  
+- Model performance was evaluated using ROC Curve analysis and AUC (Area Under the Curve) score to measure the model’s ability to distinguish between churned and non-churned customers.
+
+- Probability-based churn risk segmentation was implemented to translate model outputs into actionable business categories.  
 
 ---
 
@@ -105,7 +105,7 @@ Logistic Regression
 
 ## 📊 Key Business Insights
 
-- Small percentage of customers generate majority revenue  
+- Top customer segments contribute a disproportionately high share of total revenue, reinforcing the importance of targeted retention    strategies.  
 - Inactive customers show high churn probability  
 - Frequent buyers show strong retention behavior  
 - Customer segmentation enables targeted marketing instead of mass campaigns  
@@ -148,6 +148,8 @@ Logistic Regression
 
 ## 📌 Conclusion
 
-This project demonstrates how transaction data can be transformed into customer intelligence.  
-By combining RFM segmentation with churn prediction, businesses can proactively reduce customer loss and improve long-term profitability.
+This project demonstrates the complete analytics lifecycle — from raw data cleaning and feature engineering to segmentation, predictive modeling, and business-driven recommendations.
+
+By combining RFM segmentation with churn prediction, businesses can proactively reduce customer loss, prioritize retention strategies, and improve long-term profitability through data-driven decision making.
+
 
